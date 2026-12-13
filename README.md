@@ -1,6 +1,6 @@
 # Fotoğraf Dükkanı Veritabanı
 
-Bir fotoğraf dükkanının işlerini takip eden PostgreSQL veritabanı ve PyQt5 ile yazılmış masaüstü uygulaması. Veritabanı Yönetim Sistemleri dersi projesi.
+Bir fotoğraf dükkanının işlerini takip eden PostgreSQL veritabanı ve PyQt5 ile yazılmış masaüstü uygulaması.
 
 ## İçerik
 
