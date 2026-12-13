@@ -1,4 +1,5 @@
 import sys
+import os
 import psycopg2
 from PyQt5.QtWidgets import (QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout, 
                              QPushButton, QLabel, QLineEdit, QTableWidget, QTableWidgetItem, 
@@ -10,7 +11,7 @@ from PyQt5.QtGui import QFont, QIcon
 DB_CONFIG = {
     "dbname": "fotograf_db",
     "user": "postgres",
-    "password": "", 
+    "password": os.environ.get("DB_SIFRE", ""),
     "host": "localhost",
     "port": "5432"
 }

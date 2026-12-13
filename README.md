@@ -38,7 +38,9 @@ Giriş ekranından sonra randevu takvimi, satış/kasa ve müşteriler sekmeleri
    ```
    pip install psycopg2-binary PyQt5
    ```
-3. `fotograf_dukkan_uyg.py` içindeki `DB_CONFIG` kısmını kendi PostgreSQL bilgilerine göre düzenle ve çalıştır:
+3. PostgreSQL şifreni `DB_SIFRE` ortam değişkenine yazıp uygulamayı çalıştır:
    ```
+   export DB_SIFRE=senin_sifren
    python fotograf_dukkan_uyg.py
    ```
+   Windows'ta `export` yerine `set DB_SIFRE=senin_sifren` kullanılır.
